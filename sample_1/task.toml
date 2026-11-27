@@ -1,0 +1,33 @@
+schema_version = "1.3"
+artifacts = []
+
+[task]
+name = "pratik-kale/ledger-exactly-once-transfers"
+description = "Make a multi-process SQLite ledger API apply each client request_id at most once, never overdraw, and conserve money under retries, lost replies, restarts and concurrency"
+keywords = ["python", "sqlite", "http", "idempotency", "concurrency", "transactions"]
+[[task.authors]]
+name = "Pratik Kale"
+
+[metadata]
+difficulty = "hard"
+category = "backend"
+tags = ["idempotency", "concurrency", "retries", "data-integrity", "multi-process"]
+
+[verifier]
+timeout_sec = 600.0
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 600.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
